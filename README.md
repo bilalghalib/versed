@@ -125,6 +125,7 @@ For Arabic-source/English-translation correspondence:
 ```sh
 uv run versed alignment-doctor
 uv run versed align arabic.mARkdown english.pdf -o aligned.zip
+uv run versed align-batch manifest.json --output-dir alignment-bundles
 uv run versed verify-alignment aligned.zip
 ```
 
