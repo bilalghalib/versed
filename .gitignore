@@ -9,3 +9,6 @@ build/
 .hypothesis/
 node_modules/
 .vercel
+
+.DS_Store
+.venv/
